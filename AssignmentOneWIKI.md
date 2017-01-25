@@ -30,6 +30,13 @@ THE FOLLOWING PICTURE IS THE SNIP OF MILESTONES CREATED IN MY REPOSITORY
 ![iterations](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_1/DOCUMENTATION/milestones3.png)
 
 
-iteration one
+**ITERATION ONE**
+
+MSIterationOne milestone consists of TWO issues
+
+1. login issue
+2. registration issue 
+
+login issue is the closed issue and registrtion issue is the open issue
 
 ![milestone1](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_1/DOCUMENTATION/iteration1.1.png)
