@@ -40,3 +40,7 @@ MSIterationOne milestone consists of TWO issues
 login issue is the closed issue and registrtion issue is the open issue
 
 ![milestone1](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_1/DOCUMENTATION/iteration1.1.png)
+
+BURNDOWN CHART FOR FIRST ITERATION IS REPRESENTED IN THE FOLLOWING FIGURE
+
+![GRAPH1](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_1/DOCUMENTATION/iteration1.3.png)
