@@ -19,5 +19,27 @@ when login
 ![api](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_3/DOCUMENTATION/apis.PNG)
 
 
+WHEN CLICKED TEXT-TO-SPEECH BUTTON IT WILL NAVIGATE TO FOLLOWING SCREEN
+
+
+![ZIP1](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_3/DOCUMENTATION/zip1.PNG)
+
+
+HERE WE CAN KNOW THE ZIPCODE OF ADDRESS BY VOICE AND TEXT
+
+![zip2](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_3/DOCUMENTATION/zip2.PNG)
+
+
+AUDIO : 
+
+![zip3](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_3/DOCUMENTATION/zip3.PNG)
+
+WHEN CLICKED FACE DETECTION BUTTON IT WILL NAVIGATE TO FOLLOWING SCREEN
+
+
+![face](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_3/DOCUMENTATION/face.PNG)
+
+
+
 
 
