@@ -43,8 +43,13 @@ THEN VOICE IS GENERATED WHEN CLICKED ON CONVERT BUTTON
 ![HOME3](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_4/DOCUMENTATION/home3.png)
 
 
+THE FOLLOWING IMAGES ARE THE WIREFRAMES FOR LOGIN, REGISTER AND HOME PAGE
 
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_4/DOCUMENTATION/Loginwf.PNG)
 
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_4/DOCUMENTATION/regiswf.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_4/DOCUMENTATION/ttswf.PNG)
 
 
 
