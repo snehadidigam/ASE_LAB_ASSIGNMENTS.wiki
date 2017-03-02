@@ -29,5 +29,7 @@ THE FOLLOWING ARE THE SCREEN SHOTS OF THE SMART WATCH EMULATOR
 
 ![4](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/Location%20access.PNG)
 
+![5](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/maps.PNG)
+
 
 
