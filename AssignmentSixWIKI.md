@@ -3,6 +3,19 @@ CLASS ID: 19
 
 # ASE ASSIGNMENT SIX
 
+
+After Developing a Cardboard App: 360 Video Viewer the following are the screenshots of video output:
+
+
+![one](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/one.PNG)
+
+![two](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/two.PNG)
+
+![three](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/three.PNG)
+
+
+
+
  For Creating an innovative application and deploy it on smart watch emulator:
 
 
@@ -15,3 +28,6 @@ THE FOLLOWING ARE THE SCREEN SHOTS OF THE SMART WATCH EMULATOR
 ![3](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/locaccess.PNG)
 
 ![4](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/Location%20access.PNG)
+
+
+
