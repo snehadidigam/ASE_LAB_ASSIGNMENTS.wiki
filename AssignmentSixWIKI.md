@@ -4,6 +4,22 @@ CLASS ID: 19
 # ASE ASSIGNMENT SIX
 
 
+WIREFRAMES FOR SMART WATCH EMULATOR:
+
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/wfwatch.PNG)
+
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/wfmaps.PNG)
+
+
+
+WIREFRAMES FOR CARDBOARD APPLICATION
+
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_6/DOCUMENTATION/wfvideo.PNG)
+
+
 After Developing a Cardboard App: 360 Video Viewer the following are the screenshots of video output:
 
 
