@@ -47,7 +47,13 @@ FOLLOWING IS THE HOME PAGE IN EMULATOR
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/home11.PNG)
 
 
+3. APIS FOR BROWSER
 
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sneha1.JPG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sneha2.JPG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sneha3.JPG)
 
 
 WIREFRAMES FOR THE IONIC APPLICATION
