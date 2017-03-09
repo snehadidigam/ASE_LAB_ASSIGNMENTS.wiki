@@ -46,3 +46,16 @@ FOLLOWING IS THE HOME PAGE IN EMULATOR
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/home11.PNG)
 
+
+
+
+
+WIREFRAMES FOR THE IONIC APPLICATION
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/Loginwf.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/Logwf.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/REGWF.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/regiswf.PNG)
