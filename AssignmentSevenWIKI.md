@@ -34,6 +34,8 @@ FOLLOWING IS THE REGISTER PAGE IN EMULATOR
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/r11.PNG)
 
 
+In Home page teo buttons are created for Two Web Services
+
 
 3. HOME PAGE IN BROWSER
 
