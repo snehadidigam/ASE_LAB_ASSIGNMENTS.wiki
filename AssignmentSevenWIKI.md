@@ -33,3 +33,14 @@ FOLLOWING IS THE REGISTER PAGE IN EMULATOR
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/r11.PNG)
 
+
+
+3. HOME PAGE IN BROWSER
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/home.PNG)
+
+
+FOLLOWING IS THE HOME PAGE IN EMULATOR
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/home11.PNG)
+
