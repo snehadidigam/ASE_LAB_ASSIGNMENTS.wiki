@@ -5,6 +5,11 @@ CLASS ID: 19
 
 THE FOLLOWING ARE THE SCREENSHOTS OF THE IONIC APPLICATION
 
+In this application I have created a basic login with 2 buttons “Login” and “Register”
+* On clicking “Login” button, user is navigated to “Home” page 
+* On clicking “Register” button, user is navigated to “Registration” page
+
+
 1. LOGIN PAGE IN BROWSER
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/login1.PNG)
