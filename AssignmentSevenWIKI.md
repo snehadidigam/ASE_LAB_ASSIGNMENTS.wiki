@@ -62,6 +62,22 @@ CUSTOM SEARCH :
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sneha3.JPG)
 
 
+APIS RUNNING IN EMULATOR
+
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sweety1.JPG)
+
+
+SENTIMENT ANALYSIS:
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sweety2.JPG)
+
+
+CUSTOM SEARCH: 
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sweety3.JPG)
+
+
 WIREFRAMES FOR THE IONIC APPLICATION
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/Loginwf.PNG)
