@@ -51,7 +51,13 @@ FOLLOWING IS THE HOME PAGE IN EMULATOR
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sneha1.JPG)
 
+SENTIMENT ANALYSIS :
+
+
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sneha2.JPG)
+
+CUSTOM SEARCH : 
+
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_7/DOCUMENTATION/sneha3.JPG)
 
