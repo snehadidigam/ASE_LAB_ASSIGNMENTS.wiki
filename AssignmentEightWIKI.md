@@ -2,3 +2,39 @@ NAME: SNEHA DIDIGAM
 CLASS ID: 19
 
 # ASE ASSIGNMENT EIGHT
+
+WHEN IONIC APPLICATION RUN IN EMULATOR 
+
+INDEX PAGE : 
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/11.PNG)
+
+
+REGISTER PAGE : 
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/14.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/15.PNG)
+
+
+LOGIN PAGE : 
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/12.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/13.PNG)
+
+
+AFTER LOGIN THE PAGE IS DIRECTED TO SCANNER PAGE 
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/16.PNG)
+
+
+NOW FOLLOWING ARE THE EXAMPLES FOR BAR CODE SCANNERS 
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/17.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/18.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/19.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_8/DOCUMENTATION/20.PNG)
