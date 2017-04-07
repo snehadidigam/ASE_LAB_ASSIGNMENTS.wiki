@@ -26,3 +26,37 @@ LIST OF USER RECORDS DISPLAYED IN BROWSER:
 
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/userRecords.PNG)
+
+WHEN TRYING TO UPDATE THE USER WE NEED ID OF THAT RECORD, THE FOLLOWING SCREENSHOTS DISPLAY THE UPDATION OF RECORDS
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/update1.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/update2.PNG)
+
+CHECKING THE LIST OF USER RECORDS
+
+THE TARGETED RECORD IS UPDATED
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/update3.PNG)
+
+ALSO IN MONGODB THE RECORD IS UPDATED
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/update4.PNG)
+
+
+SIMILARLY WE CAN DELETE ANY USER RECORD:
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/delete.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/delete2.PNG)
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/delete3.PNG)
+
+
+
+
+
+
+
+
+
