@@ -20,3 +20,9 @@ FOLLOWING ARE THE SCREENSHOTS OF MLAB ACCOUNT AFTER INSERTING RECORDS:
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/mlab.PNG)
 
 ![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/records.PNG)
+
+
+LIST OF USER RECORDS DISPLAYED IN BROWSER:
+
+
+![](https://github.com/snehadidigam/ASE_LAB_ASSIGNMENTS/blob/master/ASSIGNMENT_10/DOCUMENTATION/userRecords.PNG)
