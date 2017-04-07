@@ -1,1 +1,7 @@
-sneha didigam
+
+NAME: SNEHA DIDIGAM
+CLASS ID: 19
+
+# ASE ASSIGNMENT ONE
+
+
